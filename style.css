@@ -1,0 +1,55 @@
+body {
+    font-family: sans-serif;
+}
+
+
+
+.banner {
+    background-color: #003049;
+    text-align: center;
+    color: white;
+    padding: 9px;
+    font-size: 20px;
+
+}
+
+.p-center {
+    text-align: center;
+}
+
+.h-center {
+    text-align: center;
+    color: #D62828;
+}
+
+.text-center {
+    text-align: center;
+    list-style-position: inside;
+    padding-right: 55px;
+
+}
+
+/* 
+.img-center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 27%;
+    height: 27%;
+}
+
+.piano-center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 27%;
+    height: 27%;
+} */
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 27%;
+    height: 27%;
+}
